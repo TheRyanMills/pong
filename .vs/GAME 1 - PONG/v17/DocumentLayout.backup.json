@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rtmil\\Godot\\game-1-pong\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{618F02BF-A0DD-4E00-B4C6-B66695926FCD}|Game 1 - Pong.csproj|c:\\users\\rtmil\\godot\\game-1-pong\\scripts\\ball.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{618F02BF-A0DD-4E00-B4C6-B66695926FCD}|Game 1 - Pong.csproj|solutionrelative:scripts\\ball.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{618F02BF-A0DD-4E00-B4C6-B66695926FCD}|Game 1 - Pong.csproj|c:\\users\\rtmil\\godot\\game-1-pong\\scripts\\compaddle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{618F02BF-A0DD-4E00-B4C6-B66695926FCD}|Game 1 - Pong.csproj|solutionrelative:scripts\\compaddle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{618F02BF-A0DD-4E00-B4C6-B66695926FCD}|Game 1 - Pong.csproj|c:\\users\\rtmil\\godot\\game-1-pong\\scripts\\player2paddle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{618F02BF-A0DD-4E00-B4C6-B66695926FCD}|Game 1 - Pong.csproj|solutionrelative:scripts\\player2paddle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{618F02BF-A0DD-4E00-B4C6-B66695926FCD}|Game 1 - Pong.csproj|c:\\users\\rtmil\\godot\\game-1-pong\\scripts\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{618F02BF-A0DD-4E00-B4C6-B66695926FCD}|Game 1 - Pong.csproj|solutionrelative:scripts\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{618F02BF-A0DD-4E00-B4C6-B66695926FCD}|Game 1 - Pong.csproj|c:\\users\\rtmil\\godot\\game-1-pong\\scripts\\paddle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{618F02BF-A0DD-4E00-B4C6-B66695926FCD}|Game 1 - Pong.csproj|solutionrelative:scripts\\paddle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{618F02BF-A0DD-4E00-B4C6-B66695926FCD}|Game 1 - Pong.csproj|c:\\users\\rtmil\\godot\\game-1-pong\\scripts\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{618F02BF-A0DD-4E00-B4C6-B66695926FCD}|Game 1 - Pong.csproj|solutionrelative:scripts\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{618F02BF-A0DD-4E00-B4C6-B66695926FCD}|Game 1 - Pong.csproj|c:\\users\\rtmil\\godot\\game-1-pong\\scripts\\player1paddle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{618F02BF-A0DD-4E00-B4C6-B66695926FCD}|Game 1 - Pong.csproj|solutionrelative:scripts\\player1paddle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{618F02BF-A0DD-4E00-B4C6-B66695926FCD}|Game 1 - Pong.csproj|c:\\users\\rtmil\\godot\\game-1-pong\\scripts\\global.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{618F02BF-A0DD-4E00-B4C6-B66695926FCD}|Game 1 - Pong.csproj|solutionrelative:scripts\\global.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Global.cs",
+              "DocumentMoniker": "C:\\Users\\rtmil\\Godot\\game-1-pong\\scripts\\Global.cs",
+              "RelativeDocumentMoniker": "scripts\\Global.cs",
+              "ToolTip": "C:\\Users\\rtmil\\Godot\\game-1-pong\\scripts\\Global.cs",
+              "RelativeToolTip": "scripts\\Global.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T20:54:43.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Users\\rtmil\\Godot\\game-1-pong\\scripts\\Menu.cs",
+              "RelativeDocumentMoniker": "scripts\\Menu.cs",
+              "ToolTip": "C:\\Users\\rtmil\\Godot\\game-1-pong\\scripts\\Menu.cs",
+              "RelativeToolTip": "scripts\\Menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T19:05:30.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Users\\rtmil\\Godot\\game-1-pong\\scripts\\Game.cs",
+              "RelativeDocumentMoniker": "scripts\\Game.cs",
+              "ToolTip": "C:\\Users\\rtmil\\Godot\\game-1-pong\\scripts\\Game.cs",
+              "RelativeToolTip": "scripts\\Game.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T19:01:28.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Paddle.cs",
+              "DocumentMoniker": "C:\\Users\\rtmil\\Godot\\game-1-pong\\scripts\\Paddle.cs",
+              "RelativeDocumentMoniker": "scripts\\Paddle.cs",
+              "ToolTip": "C:\\Users\\rtmil\\Godot\\game-1-pong\\scripts\\Paddle.cs",
+              "RelativeToolTip": "scripts\\Paddle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T19:01:53.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Player1Paddle.cs",
+              "DocumentMoniker": "C:\\Users\\rtmil\\Godot\\game-1-pong\\scripts\\Player1Paddle.cs",
+              "RelativeDocumentMoniker": "scripts\\Player1Paddle.cs",
+              "ToolTip": "C:\\Users\\rtmil\\Godot\\game-1-pong\\scripts\\Player1Paddle.cs",
+              "RelativeToolTip": "scripts\\Player1Paddle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T19:02:03.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Player2Paddle.cs",
+              "DocumentMoniker": "C:\\Users\\rtmil\\Godot\\game-1-pong\\scripts\\Player2Paddle.cs",
+              "RelativeDocumentMoniker": "scripts\\Player2Paddle.cs",
+              "ToolTip": "C:\\Users\\rtmil\\Godot\\game-1-pong\\scripts\\Player2Paddle.cs",
+              "RelativeToolTip": "scripts\\Player2Paddle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T19:02:40.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ComPaddle.cs",
+              "DocumentMoniker": "C:\\Users\\rtmil\\Godot\\game-1-pong\\scripts\\ComPaddle.cs",
+              "RelativeDocumentMoniker": "scripts\\ComPaddle.cs",
+              "ToolTip": "C:\\Users\\rtmil\\Godot\\game-1-pong\\scripts\\ComPaddle.cs",
+              "RelativeToolTip": "scripts\\ComPaddle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T19:03:05.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ball.cs",
+              "DocumentMoniker": "C:\\Users\\rtmil\\Godot\\game-1-pong\\scripts\\Ball.cs",
+              "RelativeDocumentMoniker": "scripts\\Ball.cs",
+              "ToolTip": "C:\\Users\\rtmil\\Godot\\game-1-pong\\scripts\\Ball.cs",
+              "RelativeToolTip": "scripts\\Ball.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T19:01:40.889Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

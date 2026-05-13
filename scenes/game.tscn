@@ -1,0 +1,159 @@
+[gd_scene format=3 uid="uid://bwtnlfyl4args"]
+
+[ext_resource type="Script" uid="uid://cp87c5ajdre6n" path="res://scripts/Game.cs" id="1_p57ef"]
+[ext_resource type="Script" uid="uid://0cqe2g16dq1b" path="res://scripts/Player1Paddle.cs" id="2_u5sy4"]
+[ext_resource type="Script" uid="uid://1seb12vg7rrs" path="res://scripts/Ball.cs" id="5_vtaks"]
+[ext_resource type="FontFile" uid="uid://cjdyk4mstp7b7" path="res://assets/PublicPixel-rv0pA.ttf" id="6_kvpfn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
+size = Vector2(20, 150)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h2yge"]
+size = Vector2(10, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1bvp3"]
+size = Vector2(1000, 50)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lquwl"]
+size = Vector2(1000, 50)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7mycd"]
+size = Vector2(50, 750)
+
+[node name="Game" type="Node2D" unique_id=1284509322]
+script = ExtResource("1_p57ef")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1304813732]
+offset_right = 1000.0
+offset_bottom = 750.0
+color = Color(0, 0, 0, 1)
+
+[node name="Midline" type="ColorRect" parent="." unique_id=2133070931]
+offset_left = 495.0
+offset_right = 505.0
+offset_bottom = 750.0
+size_flags_horizontal = 4
+size_flags_vertical = 0
+color = Color(0.33333334, 0.33333334, 0.33333334, 1)
+
+[node name="Player1Paddle" type="StaticBody2D" parent="." unique_id=1011664012]
+position = Vector2(50, 375)
+script = ExtResource("2_u5sy4")
+
+[node name="ColorRect" type="ColorRect" parent="Player1Paddle" unique_id=624192789]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -75.0
+offset_right = 20.0
+offset_bottom = 75.0
+grow_vertical = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player1Paddle" unique_id=1582964446]
+position = Vector2(10, 0)
+shape = SubResource("RectangleShape2D_0xm2m")
+
+[node name="Ball" type="CharacterBody2D" parent="." unique_id=1708717054]
+position = Vector2(-100, 375)
+collision_mask = 3
+script = ExtResource("5_vtaks")
+
+[node name="ColorRect" type="ColorRect" parent="Ball" unique_id=171868430]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -5.0
+offset_top = -5.0
+offset_right = 5.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ball" unique_id=319775431]
+shape = SubResource("RectangleShape2D_h2yge")
+
+[node name="Boundaries" type="StaticBody2D" parent="." unique_id=305923602]
+collision_layer = 2
+
+[node name="Top" type="CollisionShape2D" parent="Boundaries" unique_id=702369278]
+position = Vector2(500, -25)
+shape = SubResource("RectangleShape2D_1bvp3")
+
+[node name="Bottom" type="CollisionShape2D" parent="Boundaries" unique_id=342233469]
+position = Vector2(500, 775)
+shape = SubResource("RectangleShape2D_lquwl")
+
+[node name="ScoreLeft" type="Area2D" parent="." unique_id=443389386]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ScoreLeft" unique_id=664439074]
+position = Vector2(-25, 375)
+shape = SubResource("RectangleShape2D_7mycd")
+
+[node name="ScoreRight" type="Area2D" parent="." unique_id=893602802]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ScoreRight" unique_id=205234696]
+position = Vector2(1025, 375)
+shape = SubResource("RectangleShape2D_7mycd")
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1878953663]
+
+[node name="Player1Score" type="Label" parent="HUD" unique_id=1271714411]
+offset_left = 310.0
+offset_top = 25.0
+offset_right = 470.0
+offset_bottom = 105.0
+theme_override_fonts/font = ExtResource("6_kvpfn")
+theme_override_font_sizes/font_size = 80
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Player2Score" type="Label" parent="HUD" unique_id=1701744022]
+offset_left = 540.0
+offset_top = 25.0
+offset_right = 700.0
+offset_bottom = 105.0
+theme_override_fonts/font = ExtResource("6_kvpfn")
+theme_override_font_sizes/font_size = 80
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Ready!" type="Label" parent="HUD" unique_id=2073567472]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -240.0
+offset_top = -40.0
+offset_right = 240.0
+offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("6_kvpfn")
+theme_override_font_sizes/font_size = 80
+text = "READY!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GraceTimer" type="Timer" parent="." unique_id=2025121182]
+one_shot = true
+autostart = true
+
+[node name="ReadyTimer" type="Timer" parent="." unique_id=794384178]
+wait_time = 0.75
+one_shot = true
+
+[node name="StartTimer" type="Timer" parent="." unique_id=1281533482]
+wait_time = 0.25
+one_shot = true
+
+[connection signal="body_entered" from="ScoreLeft" to="." method="OnScoreLeftBodyEntered"]
+[connection signal="body_entered" from="ScoreRight" to="." method="OnScoreRightBodyEntered"]
+[connection signal="timeout" from="GraceTimer" to="." method="OnGraceTimerTimeout"]
+[connection signal="timeout" from="ReadyTimer" to="." method="OnReadyTimerTimeout"]
+[connection signal="timeout" from="StartTimer" to="." method="OnStartTimerTimeout"]

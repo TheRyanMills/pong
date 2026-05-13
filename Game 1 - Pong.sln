@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Game 1 - Pong", "Game 1 - Pong.csproj", "{618F02BF-A0DD-4E00-B4C6-B66695926FCD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		ExportDebug|Any CPU = ExportDebug|Any CPU
+		ExportRelease|Any CPU = ExportRelease|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{618F02BF-A0DD-4E00-B4C6-B66695926FCD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{618F02BF-A0DD-4E00-B4C6-B66695926FCD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{618F02BF-A0DD-4E00-B4C6-B66695926FCD}.ExportDebug|Any CPU.ActiveCfg = ExportDebug|Any CPU
+		{618F02BF-A0DD-4E00-B4C6-B66695926FCD}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
+		{618F02BF-A0DD-4E00-B4C6-B66695926FCD}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
+		{618F02BF-A0DD-4E00-B4C6-B66695926FCD}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7D5E05B1-BF38-4AD9-9B13-7B27E8B512F8}
+	EndGlobalSection
+EndGlobal

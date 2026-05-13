@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://cjfywxh1qe2iy"]
+
+[ext_resource type="Script" uid="uid://cj5vqw3x1138q" path="res://scripts/ComPaddle.cs" id="1_bjeni"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
+size = Vector2(20, 150)
+
+[node name="ComPaddle" type="StaticBody2D" unique_id=1570599222]
+script = ExtResource("1_bjeni")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=945778844]
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -75.0
+offset_bottom = 75.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=677902907]
+position = Vector2(-10, 0)
+shape = SubResource("RectangleShape2D_0xm2m")
